@@ -1,0 +1,11 @@
+Enquiry_ID,Name,Email,Business_Type,Message,Budget,Timeline
+1,Amara Johnson,amara@example.com,Wellness Brand,I need help automating appointment bookings and customer follow-ups,800,ASAP
+2,David Smith,david@example.com,Startup,I want a simple website for my new business,500,Within 1 month
+3,Grace Adams,grace@example.com,Fashion Brand,I need social media content ideas and automation for Instagram enquiries,300,Within 2 weeks
+4,Michael Brown,michael@example.com,Food Business,I want to understand my sales data and know which products perform best,700,Within 1 month
+5,Sarah Wilson,sarah@example.com,Consulting Business,I need an AI chatbot to answer customer questions,1200,ASAP
+6,Daniel Lee,daniel@example.com,Online Store,I want to automate order tracking and email updates,1000,Within 2 weeks
+7,Faith Okoro,faith@example.com,Training Business,I need help organising student registration enquiries,600,Within 1 month
+8,John Miller,john@example.com,Local Business,I just want to ask about your services,100,Not urgent
+9,Patricia Green,patricia@example.com,Health Coach,I need a system to manage client bookings and reminders,900,ASAP
+10,Samuel King,samuel@example.com,Creative Agency,I need a dashboard to track client enquiries and project status,750,Within 2 weeks

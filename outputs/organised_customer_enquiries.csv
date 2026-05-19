@@ -1,0 +1,11 @@
+Enquiry_ID,Name,Email,Business_Type,Message,Budget,Timeline,Enquiry_Category,Urgency_Level,Lead_Score,Suggested_Action
+1,Amara Johnson,amara@example.com,Wellness Brand,i need help automating appointment bookings and customer follow-ups,800,asap,Appointment Automation,High,75,Send proposal and follow up within 24 hours
+2,David Smith,david@example.com,Startup,i want a simple website for my new business,500,within 1 month,Website Development,Medium,45,Send service information and follow up later
+3,Grace Adams,grace@example.com,Fashion Brand,i need social media content ideas and automation for instagram enquiries,300,within 2 weeks,Social Media Automation,Medium,35,Send service information and follow up later
+4,Michael Brown,michael@example.com,Food Business,i want to understand my sales data and know which products perform best,700,within 1 month,Data Analysis / Dashboard,Medium,60,Send proposal and follow up within 24 hours
+5,Sarah Wilson,sarah@example.com,Consulting Business,i need an ai chatbot to answer customer questions,1200,asap,AI Chatbot Automation,High,90,Book discovery call immediately
+6,Daniel Lee,daniel@example.com,Online Store,i want to automate order tracking and email updates,1000,within 2 weeks,Data Analysis / Dashboard,Medium,75,Send proposal and follow up within 24 hours
+7,Faith Okoro,faith@example.com,Training Business,i need help organising student registration enquiries,600,within 1 month,Registration Automation,Medium,45,Send service information and follow up later
+8,John Miller,john@example.com,Local Business,i just want to ask about your services,100,not urgent,General Enquiry,Low,20,Add to nurture list
+9,Patricia Green,patricia@example.com,Health Coach,i need a system to manage client bookings and reminders,900,asap,Appointment Automation,High,75,Send proposal and follow up within 24 hours
+10,Samuel King,samuel@example.com,Creative Agency,i need a dashboard to track client enquiries and project status,750,within 2 weeks,Data Analysis / Dashboard,Medium,60,Send proposal and follow up within 24 hours

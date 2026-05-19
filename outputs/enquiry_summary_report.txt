@@ -1,0 +1,22 @@
+SMART BUSINESS ENQUIRY AUTOMATION REPORT
+----------------------------------------
+Total Enquiries: 10
+High Priority Leads: 1
+Average Budget: €685.00
+Most Common Enquiry Category: Data Analysis / Dashboard
+
+Enquiries by Category:
+Enquiry_Category
+Data Analysis / Dashboard    3
+Appointment Automation       2
+Website Development          1
+Social Media Automation      1
+AI Chatbot Automation        1
+Registration Automation      1
+General Enquiry              1
+
+Recommended Business Actions:
+- Contact high-priority leads first.
+- Use enquiry categories to assign leads to the right service area.
+- Follow up quickly with urgent and high-budget enquiries.
+- Track repeated enquiry types to improve service offerings.
